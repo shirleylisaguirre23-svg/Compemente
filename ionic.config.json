@@ -1,0 +1,7 @@
+{
+  "name": "compomente",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
