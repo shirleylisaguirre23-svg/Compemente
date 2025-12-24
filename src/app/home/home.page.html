@@ -1,23 +1,39 @@
 <ion-header>
   <ion-toolbar color="primary">
-    <ion-title>Mi Perfil</ion-title>
+    <ion-title>Componentes iónicos</ion-title>
   </ion-toolbar>
 </ion-header>
 
+
 <ion-content class="ion-padding">
-  
-  <div style="display: flex; flex-direction: column; align-items: center; margin-top: 20px;">
-    
-    <ion-avatar style="width: 120px; height: 120px;">
-      <img src="https://ionicframework.com/docs/img/demos/avatar.svg" alt="Imagen de perfil" />
-    </ion-avatar>
 
-    <h2 style="margin-top: 15px;">¡Hola, Desarrollador!</h2>
+ 
 
-    <ion-button expand="block" color="success" style="width: 100%; margin-top: 20px;">
-      Actualizar Datos
-    </ion-button>
-    
-  </div>
+  <ion-avatar>
+    <img src="https://ionicframework.com/docs/img/demos/avatar.svg" />
+  </ion-avatar>
+
+  <br><br>
+
+  <h2></h2>
+
+  <ion-button color="primary" (click)="mostrarMensaje()">
+    Mostrar mensaje
+  </ion-button>
+
+  <ion-button color="secondary" (click)="contadorClicks()">
+    Contar clics
+  </ion-button>
+
+  <ion-button expand="block" color="success" (click)="cambiarTexto()">
+    Cambiar texto
+  </ion-button>
+
+  <ion-card>
+    <ion-card-content>
+      <p><strong>Texto guardado:</strong> {{ texto }}</p>
+      <p><strong>Clics guardados:</strong> {{ contador }}</p>
+    </ion-card-content>
+  </ion-card>
 
 </ion-content>
